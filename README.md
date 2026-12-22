@@ -1,5 +1,11 @@
 # The Lantern Tower Escape · 燃灯塔密室
 
+[![make.fun](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/baixinlei567-lgtm/lantern-tower-escape/rank.svg)
+![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/baixinlei567-lgtm/lantern-tower-escape/reward.svg)
+
+参赛单：https://make.fun/bounty/best-escape-room-game-20261221-1600
+
 A complete one-room point-and-click escape game, set in the keeper's
 study of the Lantern Tower (Randeng Fo Shelita) in Tongzhou, Beijing,
 overlooking the Grand Canal. Locked in at midnight, explore the room,
